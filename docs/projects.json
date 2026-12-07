@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-09-15",
-  "count": 12,
+  "count": 13,
   "projects": [
     {
       "year": 2026,
@@ -38,6 +38,19 @@
       "tags": ["Agent", "WebRTC", "Self-hosted"],
       "links": [
         {"label": "site", "url": "https://www.cyberverse.cc"}
+      ]
+    },
+    {
+      "year": 2026,
+      "name": "Stork Live",
+      "url": "https://github.com/jupiterspins/stork-live",
+      "description": {
+        "en": "Browser client that draws a 3D Gaussian talking head with WebGL 2 and lip-syncs it on the viewer's device from any audio track, with SDKs for React, React Native, iOS and Android.",
+        "zh": "在浏览器中用 WebGL 2 绘制 3D 高斯数字人头像，并在观看者设备上根据任意音轨实时驱动口型，提供 React、React Native、iOS 和 Android SDK。"
+      },
+      "tags": ["Browser", "3D Gaussian", "On-device"],
+      "links": [
+        {"label": "site", "url": "https://www.stork.ai/live"}
       ]
     },
     {
