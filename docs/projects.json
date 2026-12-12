@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-09-15",
-  "count": 12,
+  "count": 13,
   "projects": [
     {
       "year": 2026,
@@ -39,6 +39,17 @@
       "links": [
         {"label": "site", "url": "https://www.cyberverse.cc"}
       ]
+    },
+    {
+      "year": 2026,
+      "name": "TalkAlive",
+      "url": "https://github.com/dingguoliang8-eng/TalkAlive",
+      "description": {
+        "en": "Apache-2.0 modular real-time digital human runtime (MuseTalk 1.5 / Wav2Lip / QuickTalk, 25fps WebRTC, ~3.4GB VRAM, 9-state emotion choreography, 60s zero-GPU quickstart).",
+        "zh": "Apache-2.0 协议的模块化实时数字人运行时（MuseTalk 1.5 / Wav2Lip / QuickTalk、25fps WebRTC、约 3.4GB 显存、9 态情绪编排、60 秒零 GPU 快速体验）。"
+      },
+      "tags": ["Real-time", "Multi-backend", "WebRTC"],
+      "links": []
     },
     {
       "year": 2025,
