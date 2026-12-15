@@ -1226,6 +1226,7 @@ Runnable talking-head systems, apps, and integration frameworks that do not have
 | ------------------------------------------------------------ | ------------------------------------------------------------ |
 | [LUCIA](https://sourceforge.net/projects/lucia/)             | Development of a MPEG-4 Talking Head Engine. 💻               |
 | [Yepic Studio](https://www.g2.com/products/yepic-studio/reviews) | Create and dub talking head-style videos in minutes without expensive equipment. 🎥 |
+| [NENE Video Character Swap](https://nene.video/ai-character-swap) | Browser-based 1-photo video character swap and recast with zero manual masking and HD export. 🎬 |
 | [Mel McGee's Talkbots](https://sourceforge.net/projects/talkbots/) | A complete multi-browser, multi-platform talking head application in SVG suitable for web sites or as an avatar. 🗣️ |
 | [face3D_chung](https://sourceforge.net/projects/face3dchung/) | Create 3D character avatar head objects with texture from a single photo for your games. 🎮 |
 | [CrazyTalk](https://www.g2.com/products/crazytalk/reviews)   | Exciting features for 3D head creation and automation. 🤪     |
